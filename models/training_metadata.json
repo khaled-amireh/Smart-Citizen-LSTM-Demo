@@ -1,0 +1,26 @@
+{
+  "seed": 42,
+  "source_dataset": "Dataset/complaints.csv",
+  "original_rows": 5195,
+  "cleaned_rows": 5179,
+  "split_rows": {
+    "train": 3573,
+    "validation": 793,
+    "test": 813
+  },
+  "sequence_length": 64,
+  "vocabulary_size": 613,
+  "classes": [
+    "Drainage Blockage",
+    "Garbage",
+    "Road Damage",
+    "Streetlight Fault",
+    "Water Leakage"
+  ],
+  "epochs_completed": 9,
+  "test_accuracy": 0.988929889298893,
+  "test_macro_f1": 0.9887749035076293,
+  "architecture": "TextVectorization -> Embedding(64) -> LSTM(64) -> Dropout(0.3) -> Dense(5, softmax)",
+  "optimizer": "Adam(learning_rate=0.001)",
+  "loss": "sparse_categorical_crossentropy"
+}
