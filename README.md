@@ -2,6 +2,10 @@
 
 An AI-powered municipal complaint classification demo using an LSTM deep learning model.
 
+**Live demo:** [Open Smart Citizen](https://smart-citizen-lstm-demo.streamlit.app/)
+
+**Source:** [GitHub repository](https://github.com/khaled-amireh/Smart-Citizen-LSTM-Demo)
+
 Smart Citizen accepts a written English complaint and suggests one of five municipal categories. The Streamlit app runs inference with the saved Keras model and displays its confidence and complete probability distribution. It does not submit a complaint to a municipality.
 
 ## Features
@@ -17,7 +21,7 @@ Smart Citizen accepts a written English complaint and suggests one of five munic
 
 - Python 3.11
 - Streamlit 1.41.1
-- TensorFlow 2.16.1 / Keras 3.0.5
+- TensorFlow 2.16.1 / Keras 3.16.0
 - NumPy 1.26.4
 
 ## Model
